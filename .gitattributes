@@ -1,0 +1,16 @@
+# Normalise text files to LF in the repository.
+* text=auto
+
+# Windows scripts must keep CRLF to run in cmd.exe; Unix scripts must keep LF.
+*.bat text eol=crlf
+*.cmd text eol=crlf
+gradlew text eol=lf
+*.sh text eol=lf
+
+# Binary files: never diff or convert.
+*.jar binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.jks binary
+*.keystore binary
