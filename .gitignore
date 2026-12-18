@@ -1,0 +1,73 @@
+# Daily Yoga: files that must never be committed.
+# Kept on purpose (do not ignore): app/schemas/ (Room schema history, needed by AutoMigration
+# and the migration tests), gradle/wrapper/gradle-wrapper.jar, app/src/main/ic_launcher-playstore.png.
+
+# ---------------------------------------------------------------- Build output
+build/
+.gradle/
+.kotlin/
+.externalNativeBuild/
+.cxx/
+/captures/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+output-metadata.json
+
+# Lint baselines and reports are generated; check in lint.xml/baseline only if you add one on purpose.
+lint-results*.html
+lint-results*.xml
+
+# ---------------------------------------------------------------- Local machine config
+# SDK path is per machine.
+local.properties
+# Personal Gradle overrides (the shared gradle.properties is committed).
+gradle-local.properties
+
+# ---------------------------------------------------------------- Signing keys and secrets
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+*.p12
+*.pem
+.env
+.env.*
+secrets.properties
+# Firebase/Google config holds project keys; add it deliberately if the team agrees to share it.
+google-services.json
+
+# ---------------------------------------------------------------- IDE (Android Studio / IntelliJ)
+*.iml
+*.ipr
+*.iws
+.idea/*
+# Keep the shared project settings so everyone gets the same code style and run configs.
+!.idea/codeStyles/
+!.idea/runConfigurations.xml
+!.idea/inspectionProfiles/
+.idea/codeStyles/*.local.xml
+.vscode/
+.fleet/
+.navigation/
+
+# ---------------------------------------------------------------- Tools and OS clutter
+# tools/launcher_icon.py
+__pycache__/
+*.py[cod]
+.venv/
+# Claude Code personal settings (the shared .claude/settings.json is fine to commit).
+.claude/settings.local.json
+
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+*.log
+hs_err_pid*
+replay_pid*
+heapdump*.hprof
+*.hprof

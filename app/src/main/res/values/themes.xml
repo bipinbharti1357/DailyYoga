@@ -1,0 +1,12 @@
+<resources>
+    <!-- Compose draws all UI; the window theme only needs to be edge-to-edge and action-bar free. -->
+    <style name="Theme.DailyYoga" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.DailyYoga.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <!-- The icon's foreground layer (sun, figure, lotus) fits inside the splash's 192dp icon circle.
+             The Compose SplashContent draws it at the same size and place, so the hand-off doesn't jump. -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.DailyYoga</item>
+    </style>
+</resources>

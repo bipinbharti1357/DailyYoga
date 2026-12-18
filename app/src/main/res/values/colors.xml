@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand splash colours, taken from the launcher icon (tools/launcher_icon.py). The Compose splash uses the same ones. -->
+    <color name="splash_background">#FF2B4E3C</color>
+    <color name="splash_title">#FFFFF3E6</color>
+    <color name="splash_tagline">#FFFFD98A</color>
+</resources>
